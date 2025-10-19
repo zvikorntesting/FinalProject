@@ -1,0 +1,5 @@
+Flask>=2.2
+boto3>=1.30
+nltk
+python-dotenv>=1.0
+requests>=2.28
